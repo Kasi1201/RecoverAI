@@ -1,0 +1,9 @@
+RECOVERAI M05 — START HERE
+
+1. Read PROJECT_STATUS.md, ARCHITECTURE.md, M05_SECURITY.md, M05_TESTING.md, and M05_LOAD_TEST_PLAN.md.
+2. Run npm install, npm test, npm run typecheck, npm run lint, and npm run build.
+3. Expect 109/109 tests, clean type-check/lint, and a passing production build.
+4. Treat live Supabase RLS, transaction, advisor, and load tests as NOT RUN until executed on disposable HTTPS staging.
+5. Never expose a Supabase/Razorpay/OpenAI/approval secret or use a Razorpay live key.
+6. Use COWORK_PROMPT.md for independent Claude review.
+7. Send the complete reviewed ZIP back before starting M06.
