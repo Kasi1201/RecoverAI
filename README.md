@@ -134,3 +134,18 @@ npm run build
 - `.env.local` and secret files are strictly excluded via `.gitignore`.
 - No live Razorpay keys, OpenAI secret keys, or Supabase service keys are committed or exposed to the browser bundle.
 - Client requests use public publishable keys; sensitive DB mutations run via security-definer server RPCs.
+
+
+## Recruiter review
+
+RecoverAI is the strongest demonstration of production-minded AI engineering in this portfolio. It includes recovery diagnosis, intelligence, action planning, guardrails, attribution, durable actions, security boundaries, metrics, persistence, migration work, and a substantial test/documentation trail.
+
+The project is especially valuable because it treats AI as a system that needs policy, validation, observability, and safe execution—not just a prompt and a response.
+
+## Suggested review path
+
+1. Read the architecture and project status documents.
+2. Inspect the recovery domain modules.
+3. Review request-security and rate-limit boundaries.
+4. Explore the tests for diagnosis, actions, persistence, and provider behavior.
+5. Compare the roadmap with the implementation evidence.
