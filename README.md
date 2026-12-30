@@ -149,3 +149,8 @@ The project is especially valuable because it treats AI as a system that needs p
 3. Review request-security and rate-limit boundaries.
 4. Explore the tests for diagnosis, actions, persistence, and provider behavior.
 5. Compare the roadmap with the implementation evidence.
+
+
+## Interface direction
+
+The UI direction combines responsive product design with glassmorphism surfaces, layered gradients, soft depth, and purposeful motion. 3D-inspired cards, hover elevation, clear visual hierarchy, and state-aware color help users understand the product without overwhelming the workflow. Any motion should remain responsive, keyboard-friendly, readable on small screens, and respectful of reduced-motion preferences.
